@@ -1,0 +1,1 @@
+SpamShield project: Email Spam Detection using NLP and Naive Bayes.
